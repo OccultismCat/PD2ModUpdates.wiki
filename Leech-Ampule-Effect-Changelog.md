@@ -1,3 +1,7 @@
+**V 1.4.1**
+* Added button in mod options to toggle leech effect
+* Updated localization
+
 **V 1.4**
 * More Effect Colors Added
 * Fade effect & Fade Type on recharge effect
